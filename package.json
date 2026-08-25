@@ -1,0 +1,16 @@
+{
+  "name": "lead-enrich",
+  "version": "1.0.0",
+  "description": "Enrich a list of companies with public data: tech stack, funding filings, hiring signals, and contact links.",
+  "main": "enrich.js",
+  "type": "module",
+  "bin": { "lead-enrich": "enrich.js" },
+  "scripts": {
+    "start": "node enrich.js companies.csv",
+    "demo": "node enrich.js companies.csv -o enriched.csv"
+  },
+  "engines": { "node": ">=18" },
+  "author": "Graham Connell",
+  "license": "MIT",
+  "dependencies": {}
+}
